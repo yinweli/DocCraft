@@ -1,0 +1,4 @@
+interface:
+  display_name: "DocCraft"
+  short_description: "撰寫與改寫人或 AI 代理都能照著做的 Markdown 文件"
+  default_prompt: "使用 $doc-craft 改寫指定文件，保留原意，讓讀者容易理解並照著做。"
