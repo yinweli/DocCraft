@@ -63,6 +63,7 @@ DocCraft/
 ## 維護
 
 - 版本紀錄見 [CHANGELOG.md](CHANGELOG.md)。
+- 每個 PR 直接在 CHANGELOG 寫入新版號，不使用 Unreleased。
 
 - 以精簡的 `SKILL.md` 為核心；只在特定文件類型才用得到的規則放在 `references/`，由 `SKILL.md` 指示何時讀取。
 - 不預設任何特定程式語言、Markdown lint 指令或專案目錄。
